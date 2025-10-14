@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Sarah Calmon e Otávio Moura">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Modelos Atômicos e Linus Pauling</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Quiz: Modelos Atômicos e Linus Pauling</h1>
+
+    <form action="https://formspree.io/f/xovkpyqq" method="POST" class="fade-in">
+
+      <div class="question">
+        <h3>1. Quem foi o primeiro a propor que toda matéria era formada por partículas indivisíveis chamadas átomos?</h3>
+        <label><input type="radio" name="q1" value="Demócrito" required> Demócrito</label>
+        <label><input type="radio" name="q1" value="Dalton"> Dalton</label>
+        <label><input type="radio" name="q1" value="Rutherford"> Rutherford</label>
+      </div>
+
+      <div class="question">
+        <h3>2. Qual foi a principal ideia do Modelo de Dalton?</h3>
+        <label><input type="radio" name="q2" value="O átomo era uma esfera maciça e indivisível" required> O átomo era uma esfera maciça e indivisível</label>
+        <label><input type="radio" name="q2" value="O átomo possuía elétrons em órbitas"> O átomo possuía elétrons em órbitas</label>
+        <label><input type="radio" name="q2" value="O átomo tinha um núcleo com prótons e nêutrons"> O átomo tinha um núcleo com prótons e nêutrons</label>
+      </div>
+
+      <div class="question">
+        <h3>3. O que Thomson descobriu ao realizar seus experimentos com raios catódicos?</h3>
+        <label><input type="radio" name="q3" value="A existência do núcleo"> A existência do núcleo</label>
+        <label><input type="radio" name="q3" value="A existência do elétron" required> A existência do elétron</label>
+        <label><input type="radio" name="q3" value="A divisão do átomo"> A divisão do átomo</label>
+      </div>
+
+      <div class="question">
+        <h3>4. O que o experimento da lâmina de ouro de Rutherford demonstrou?</h3>
+        <label><input type="radio" name="q4" value="Que o átomo era indivisível"> Que o átomo era indivisível</label>
+        <label><input type="radio" name="q4" value="Que o átomo possuía um núcleo denso e positivo" required> Que o átomo possuía um núcleo denso e positivo</label>
+        <label><input type="radio" name="q4" value="Que os elétrons estavam parados"> Que os elétrons estavam parados</label>
+      </div>
+
+      <div class="question">
+        <h3>5. O que Bohr acrescentou ao modelo de Rutherford?</h3>
+        <label><input type="radio" name="q5" value="Órbitas quantizadas para os elétrons" required> Órbitas quantizadas para os elétrons</label>
+        <label><input type="radio" name="q5" value="Elétrons imóveis"> Elétrons imóveis</label>
+        <label><input type="radio" name="q5" value="Núcleo sem carga"> Núcleo sem carga</label>
+      </div>
+
+      <div class="question">
+        <h3>6. Linus Pauling é conhecido por suas contribuições em:</h3>
+        <label><input type="radio" name="q6" value="Modelo atômico de Bohr"> Modelo atômico de Bohr</label>
+        <label><input type="radio" name="q6" value="Ligações químicas e estrutura molecular" required> Ligações químicas e estrutura molecular</label>
+        <label><input type="radio" name="q6" value="Descoberta do próton"> Descoberta do próton</label>
+      </div>
+
+      <div class="question">
+        <h3>7. O diagrama de Linus Pauling mostra:</h3>
+        <label><input type="radio" name="q7" value="A ordem de preenchimento dos orbitais eletrônicos" required> A ordem de preenchimento dos orbitais eletrônicos</label>
+        <label><input type="radio" name="q7" value="A distribuição dos prótons"> A distribuição dos prótons</label>
+        <label><input type="radio" name="q7" value="A formação de íons"> A formação de íons</label>
+      </div>
+
+      <div class="question">
+        <h3>8. Qual é a principal função do diagrama de Linus Pauling?</h3>
+        <label><input type="radio" name="q8" value="Calcular o número atômico"> Calcular o número atômico</label>
+        <label><input type="radio" name="q8" value="Indicar a sequência de preenchimento dos elétrons" required> Indicar a sequência de preenchimento dos elétrons</label>
+        <label><input type="radio" name="q8" value="Organizar os elementos químicos"> Organizar os elementos químicos</label>
+      </div>
+
+      <button type="submit">Enviar Respostas</button>
+    </form>
+
+       <form action="index.html">
+        <button class="btn-start" type="submit" title="Ir para o quiz">Vamos para a tela principal?</button>
+      </form>
+  </div>
+
+  <script>
+    window.onload = () => {
+      document.querySelector('.fade-in').classList.add('show');
+    };
+  </script>
+</body>
+</html>
